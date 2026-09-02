@@ -1,0 +1,258 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+xmlns:app="http://schemas.android.com/apk/res-auto"
+android:layout_width="match_parent"
+android:layout_height="match_parent"
+android:background="#FFFEF9F0">
+
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- 颜色选择器 -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv_color_picker_focus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp" />
+
+    <!-- 专注标题输入 -->
+    <EditText
+        android:id="@+id/et_focus_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:background="@null"
+        android:hint="请输入要专注的标题"
+        android:textSize="16sp"
+        android:textColor="#FF3E2723"
+        android:textColorHint="#FFCCCCCC" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginTop="8dp"
+        android:background="#FFEEEEEE" />
+
+    <!-- 专注时长 -->
+    <LinearLayout
+        android:id="@+id/ll_focus_duration"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:background="?attr/selectableItemBackground"
+        android:padding="8dp">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="专注时长"
+            android:textSize="16sp"
+            android:textColor="#FF3E2723" />
+
+        <TextView
+            android:id="@+id/tv_focus_duration"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="30分钟"
+            android:textSize="16sp"
+            android:textColor="#FF8D6E63" />
+    </LinearLayout>
+
+    <!-- 短休息时长 -->
+    <LinearLayout
+        android:id="@+id/ll_short_break"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:background="?attr/selectableItemBackground"
+        android:padding="8dp">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="短休息时长"
+            android:textSize="16sp"
+            android:textColor="#FF3E2723" />
+
+        <TextView
+            android:id="@+id/tv_short_break"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="0分钟"
+            android:textSize="16sp"
+            android:textColor="#FF8D6E63" />
+    </LinearLayout>
+
+    <!-- 长休息时长 -->
+    <LinearLayout
+        android:id="@+id/ll_long_break"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:background="?attr/selectableItemBackground"
+        android:padding="8dp">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="长休息时长"
+            android:textSize="16sp"
+            android:textColor="#FF3E2723" />
+
+        <TextView
+            android:id="@+id/tv_long_break"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="0分钟"
+            android:textSize="16sp"
+            android:textColor="#FF8D6E63" />
+    </LinearLayout>
+
+    <!-- 长休息间隔 -->
+    <LinearLayout
+        android:id="@+id/ll_long_break_interval"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:background="?attr/selectableItemBackground"
+        android:padding="8dp">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="长休息间隔"
+            android:textSize="16sp"
+            android:textColor="#FF3E2723" />
+
+        <TextView
+            android:id="@+id/tv_long_break_interval"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="0个"
+            android:textSize="16sp"
+            android:textColor="#FF8D6E63" />
+    </LinearLayout>
+
+    <!-- 自动番茄专注次数 -->
+    <LinearLayout
+        android:id="@+id/ll_auto_focus_count"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:background="?attr/selectableItemBackground"
+        android:padding="8dp">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="自动番茄专注次数"
+            android:textSize="16sp"
+            android:textColor="#FF3E2723" />
+
+        <TextView
+            android:id="@+id/tv_auto_focus_count"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="永久"
+            android:textSize="16sp"
+            android:textColor="#FF8D6E63" />
+    </LinearLayout>
+
+    <!-- 自动开始专注 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:padding="8dp">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="自动开始专注"
+            android:textSize="16sp"
+            android:textColor="#FF3E2723" />
+
+        <Switch
+            android:id="@+id/switch_auto_start_focus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:checked="false" />
+
+        <TextView
+            android:id="@+id/tv_auto_start_focus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="关闭"
+            android:textSize="14sp"
+            android:textColor="#FF8D6E63"
+            android:visibility="gone" />
+    </LinearLayout>
+
+    <!-- 自动开始休息 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:padding="8dp">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="自动开始休息"
+            android:textSize="16sp"
+            android:textColor="#FF3E2723" />
+
+        <Switch
+            android:id="@+id/switch_auto_start_break"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:checked="false" />
+
+        <TextView
+            android:id="@+id/tv_auto_start_break"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="关闭"
+            android:textSize="14sp"
+            android:textColor="#FF8D6E63"
+            android:visibility="gone" />
+    </LinearLayout>
+
+    <!-- 创建按钮 -->
+    <Button
+        android:id="@+id/btn_create_focus"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_marginTop="48dp"
+        android:text="创建专注"
+        android:textSize="16sp"
+        android:textColor="#FFFFFFFF"
+        android:backgroundTint="#FFF5A623"
+        app:cornerRadius="28dp" />
+
+</LinearLayout>
+</ScrollView>

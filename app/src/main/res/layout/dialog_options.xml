@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:background="#FFFFFFFF"
+android:orientation="vertical">
+
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:padding="16dp">
+
+    <ImageButton
+        android:id="@+id/btn_back"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:src="@drawable/ic_arrow_left"
+        app:tint="#FF3E2723" />
+
+    <TextView
+        android:id="@+id/tv_dialog_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:text="选择"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#FF3E2723" />
+
+    <ImageButton
+        android:id="@+id/btn_add"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:background="@drawable/bg_circle_orange"
+        android:src="@drawable/ic_add"
+        android:padding="4dp"
+        app:tint="#FFFFFFFF" />
+</LinearLayout>
+
+<LinearLayout
+    android:id="@+id/ll_options"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical" />
+
+<!-- 确定按钮 -->
+<Button
+    android:id="@+id/btn_confirm"
+    android:layout_width="match_parent"
+    android:layout_height="56dp"
+    android:layout_margin="16dp"
+    android:text="确定"
+    android:textSize="16sp"
+    android:textColor="#FFFFFFFF"
+    android:backgroundTint="#FFF5A623"
+    app:cornerRadius="28dp" />
+
+</LinearLayout>

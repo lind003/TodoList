@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+android:layout_width="60dp"
+android:layout_height="match_parent"
+android:gravity="center"
+android:orientation="vertical"
+android:padding="4dp">
+
+<TextView
+    android:id="@+id/tv_week_day"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="周一"
+    android:textSize="12sp"
+    android:textColor="#FF8D6E63" />
+
+<TextView
+    android:id="@+id/tv_day"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="4dp"
+    android:text="01"
+    android:textSize="20sp"
+    android:textStyle="bold"
+    android:textColor="#FF3E2723" />
+
+</LinearLayout>

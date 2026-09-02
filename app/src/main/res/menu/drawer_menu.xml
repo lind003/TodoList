@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_todo_list"
+            android:icon="@android:drawable/ic_menu_agenda"
+            android:title="@string/todo_list" />
+        <item
+            android:id="@+id/nav_completed"
+            android:icon="@android:drawable/ic_menu_sort_by_size"
+            android:title="@string/completed" />
+        <item
+            android:id="@+id/nav_stats"
+            android:icon="@android:drawable/ic_menu_sort_by_size"
+            android:title="@string/statistics" />
+        <item
+            android:id="@+id/nav_chat"
+            android:icon="@android:drawable/ic_menu_send"
+            android:title="@string/chat" />
+    </group>
+
+    <item android:title="功能">
+        <menu>
+            <item
+                android:id="@+id/nav_location"
+                android:icon="@android:drawable/ic_menu_mylocation"
+                android:title="@string/location_service" />
+            <item
+                android:id="@+id/nav_media"
+                android:icon="@android:drawable/ic_menu_gallery"
+                android:title="@string/media" />
+            <item
+                android:id="@+id/nav_network"
+                android:icon="@android:drawable/ic_menu_share"
+                android:title="@string/network" />
+        </menu>
+    </item>
+
+    <item android:title="其他">
+        <menu>
+            <item
+                android:id="@+id/nav_settings"
+                android:icon="@android:drawable/ic_menu_preferences"
+                android:title="@string/settings" />
+            <item
+                android:id="@+id/nav_logout"
+                android:icon="@android:drawable/ic_menu_close_clear_cancel"
+                android:title="@string/logout" />
+        </menu>
+    </item>
+
+</menu>

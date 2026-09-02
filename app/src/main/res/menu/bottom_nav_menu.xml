@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+<item
+    android:id="@+id/nav_habit"
+    android:icon="@drawable/ic_logo"
+    android:title="习惯" />
+<item
+    android:id="@+id/nav_todo"
+    android:icon="@drawable/ic_todo"
+    android:title="待办" />
+<item
+    android:id="@+id/nav_focus"
+    android:icon="@drawable/ic_tomato"
+    android:title="专注" />
+<item
+    android:id="@+id/nav_profile"
+    android:icon="@drawable/ic_avatar"
+    android:title="我的" />
+</menu>

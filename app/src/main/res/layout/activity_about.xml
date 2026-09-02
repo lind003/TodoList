@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+android:layout_height="match_parent"
+android:background="#FFFEF9F0"
+android:orientation="vertical"
+android:gravity="center_horizontal"
+android:padding="32dp">
+
+<ImageView
+    android:layout_width="80dp"
+    android:layout_height="80dp"
+    android:src="@drawable/ic_logo"
+    app:tint="#FFF5A623" />
+
+<TextView
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="16dp"
+    android:text="极简待办清单"
+    android:textSize="24sp"
+    android:textStyle="bold"
+    android:textColor="#FF3E2723" />
+
+<TextView
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="8dp"
+    android:text="版本 1.0.0"
+    android:textSize="14sp"
+    android:textColor="#FF8D6E63" />
+
+<TextView
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="32dp"
+    android:text="极简待办清单是一款专注于帮助用户养成良好习惯、管理待办事项的应用。\n\n我们致力于提供简洁、高效的时间管理工具，让您的生活更有条理。"
+    android:textSize="14sp"
+    android:textColor="#FF8D6E63"
+    android:lineSpacingMultiplier="1.5"
+    android:gravity="center" />
+
+</LinearLayout>

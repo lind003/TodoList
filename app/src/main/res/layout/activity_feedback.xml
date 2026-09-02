@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+xmlns:app="http://schemas.android.com/apk/res-auto"
+android:layout_width="match_parent"
+android:layout_height="match_parent"
+android:background="#FFFEF9F0"
+android:orientation="vertical"
+android:padding="16dp">
+
+<com.google.android.material.textfield.TextInputLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:hint="请输入您的反馈内容"
+    app:boxBackgroundMode="outline"
+    style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+
+    <com.google.android.material.textfield.TextInputEditText
+        android:id="@+id/et_feedback"
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:gravity="top"
+        android:inputType="textMultiLine" />
+</com.google.android.material.textfield.TextInputLayout>
+
+<Button
+    android:id="@+id/btn_submit"
+    android:layout_width="match_parent"
+    android:layout_height="56dp"
+    android:layout_marginTop="24dp"
+    android:text="提交反馈"
+    android:textSize="16sp"
+    android:backgroundTint="#FFF5A623"
+    app:cornerRadius="8dp" />
+
+</LinearLayout>

@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+xmlns:app="http://schemas.android.com/apk/res-auto"
+android:layout_width="match_parent"
+android:layout_height="match_parent"
+android:background="#FFFEF9F0"
+android:orientation="vertical"
+android:gravity="center_horizontal"
+android:padding="32dp">
+
+<!-- Logo -->
+<ImageView
+    android:layout_width="80dp"
+    android:layout_height="80dp"
+    android:layout_marginTop="64dp"
+    android:src="@drawable/ic_logo"
+    app:tint="#FFF5A623" />
+
+<TextView
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="16dp"
+    android:text="极简待办清单"
+    android:textSize="24sp"
+    android:textStyle="bold"
+    android:textColor="#FF3E2723" />
+
+<TextView
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="8dp"
+    android:text="养成好习惯，从这里开始"
+    android:textSize="14sp"
+    android:textColor="#FF8D6E63" />
+
+<!-- 登录表单 -->
+<com.google.android.material.textfield.TextInputLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="48dp"
+    android:hint="用户名"
+    app:boxBackgroundMode="outline"
+    app:boxStrokeColor="#FFF5A623"
+    style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+
+    <com.google.android.material.textfield.TextInputEditText
+        android:id="@+id/et_username"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="text" />
+</com.google.android.material.textfield.TextInputLayout>
+
+<com.google.android.material.textfield.TextInputLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="16dp"
+    android:hint="密码"
+    app:boxBackgroundMode="outline"
+    app:boxStrokeColor="#FFF5A623"
+    app:endIconMode="password_toggle"
+    style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+
+    <com.google.android.material.textfield.TextInputEditText
+        android:id="@+id/et_password"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="textPassword" />
+</com.google.android.material.textfield.TextInputLayout>
+
+<Button
+    android:id="@+id/btn_login"
+    android:layout_width="match_parent"
+    android:layout_height="56dp"
+    android:layout_marginTop="32dp"
+    android:text="登录"
+    android:textSize="16sp"
+    android:backgroundTint="#FFF5A623"
+    app:cornerRadius="8dp" />
+
+<TextView
+    android:id="@+id/tv_register"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="24dp"
+    android:text="还没有账号？立即注册"
+    android:textSize="14sp"
+    android:textColor="#FFF5A623" />
+
+</LinearLayout>

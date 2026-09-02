@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="48dp"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:layout_marginTop="8dp">
+
+    <CheckBox
+        android:id="@+id/cb_sub_task"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:buttonTint="#FFF5A623" />
+
+    <EditText
+        android:id="@+id/et_sub_task"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:background="@null"
+        android:hint="请输入具体待办事项"
+        android:textSize="14sp"
+        android:textColor="#FF3E2723"
+        android:textColorHint="#FFCCCCCC" />
+
+    <ImageButton
+        android:id="@+id/btn_remove_sub_task"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:src="@drawable/ic_close"
+        app:tint="#FFCCCCCC" />
+
+</LinearLayout>

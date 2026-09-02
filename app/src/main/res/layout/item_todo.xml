@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginVertical="4dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="2dp"
+    app:cardBackgroundColor="#FFFFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <!-- 主任务区域 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <!-- 完成复选框 -->
+            <CheckBox
+                android:id="@+id/cb_complete"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="12dp"
+                android:buttonTint="#FFF5A623" />
+
+            <!-- 待办内容 -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/tv_title"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="待办标题"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="#FF3E2723" />
+
+                <TextView
+                    android:id="@+id/tv_description"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="待办描述"
+                    android:textSize="13sp"
+                    android:textColor="#FF8D6E63"
+                    android:maxLines="2"
+                    android:ellipsize="end" />
+            </LinearLayout>
+
+            <!-- 优先级标签 -->
+            <TextView
+                android:id="@+id/tv_priority"
+                android:layout_width="48dp"
+                android:layout_height="28dp"
+                android:gravity="center"
+                android:text="中"
+                android:textSize="12sp"
+                android:textColor="#FFFFFFFF"
+                android:background="@drawable/bg_priority_rounded"
+                android:layout_marginStart="8dp" />
+        </LinearLayout>
+
+        <!-- 子任务列表 -->
+        <LinearLayout
+            android:id="@+id/ll_sub_tasks"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="8dp"
+            android:layout_marginStart="36dp"
+            android:visibility="gone" />
+
+        <!-- AI分类标签 -->
+        <TextView
+            android:id="@+id/tv_ai_tags"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:layout_marginStart="36dp"
+            android:text="AI分类"
+            android:textSize="11sp"
+            android:textColor="#FF8D6E63"
+            android:background="@drawable/bg_tag"
+            android:paddingHorizontal="8dp"
+            android:paddingVertical="2dp"
+            android:visibility="gone" />
+
+    </LinearLayout>
+</androidx.cardview.widget.CardView>
