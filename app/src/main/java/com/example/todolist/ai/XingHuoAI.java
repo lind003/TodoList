@@ -26,9 +26,9 @@ public class XingHuoAI {
     private static final String TAG = "XingHuoAI";
 
     // 从讯飞控制台获取
-    private static final String APPID = "d592576e";
-    private static final String API_KEY = "1ae25fafa3415087931bdb3e93d23081";
-    private static final String API_SECRET = "YzI2OGQxNzBmYTg3OGQ0MzlmNTI2N2Iw";
+    private static final String APPID = "";
+    private static final String API_KEY = "";
+    private static final String API_SECRET = "";
 
     // API地址（v2.0通用接口，OpenAI兼容格式）
     private static final String API_URL = "https://spark-api-open.xf-yun.com/v1/chat/completions";
